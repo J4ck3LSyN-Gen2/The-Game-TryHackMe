@@ -1,6 +1,6 @@
 # Room: The Game (TryHackMe)
 
-_Player:_ [J4ck3LSyN]
+_Player:_ [J4ck3LSyN](https://tryhackme.com/p/J4ck3LSyN)
 
 ## Methodology
 
